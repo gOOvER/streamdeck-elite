@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Elite Dangerous — Power</title>
+  <link rel="stylesheet" href="../sdpi.css" />
+  <script src="../pi-common.js"></script>
+</head>
+<body>
+<div class="sdpi-wrapper">
+  <div class="sdpi-item">
+    <div class="sdpi-item-label">Function</div>
+    <select class="sdpi-item-value select sdProperty" id="function" oninput="setSettings()">
+      <option value="SYS">System</option>
+      <option value="ENG">Engine</option>
+      <option value="WEP">Weapons</option>
+      <option value="RST">Reset</option>
+    </select>
+  </div>
+  <hr />
+  <div type="group" class="sdpi-item">
+    <div class="sdpi-item-label">MAX Pips</div>
+    <div class="sdpi-item-group">
+      <div class="sdpi-item">
+        <div class="sdpi-item-label" onclick="clearFileName('primaryImage');">Image</div>
+        <div class="sdpi-item-group file">
+          <input class="sdpi-item-value sdProperty sdFile" type="file" id="primaryImage" accept=".jpg,.jpeg,.png,.ico,.gif,.bmp,.webp,.svg" oninput="setSettings()" />
+          <label class="sdpi-file-info" for="primaryImage" id="primaryImageFilename">No file...</label>
+          <label class="sdpi-file-label" for="primaryImage">Choose file...</label>
+        </div>
+      </div>
+      <div type="color" class="sdpi-item">
+        <div class="sdpi-item-label">Pip Color</div>
+        <input class="sdpi-item-value sdProperty" type="color" id="primaryPipColor" value="#ffffff" oninput="setSettings()" />
+      </div>
+    </div>
+  </div>
+  <hr />
+  <div type="group" class="sdpi-item">
+    <div class="sdpi-item-label">Default</div>
+    <div class="sdpi-item-group">
+      <div class="sdpi-item">
+        <div class="sdpi-item-label" onclick="clearFileName('secondaryImage');">Image</div>
+        <div class="sdpi-item-group file">
+          <input class="sdpi-item-value sdProperty sdFile" type="file" id="secondaryImage" accept=".jpg,.jpeg,.png,.ico,.gif,.bmp,.webp,.svg" oninput="setSettings()" />
+          <label class="sdpi-file-info" for="secondaryImage" id="secondaryImageFilename">No file...</label>
+          <label class="sdpi-file-label" for="secondaryImage">Choose file...</label>
+        </div>
+      </div>
+      <div type="color" class="sdpi-item">
+        <div class="sdpi-item-label">Pip Color</div>
+        <input class="sdpi-item-value sdProperty" type="color" id="secondaryPipColor" value="#ffffff" oninput="setSettings()" />
+      </div>
+      <div type="color" class="sdpi-item">
+        <div class="sdpi-item-label">Half Pip Color</div>
+        <input class="sdpi-item-value sdProperty" type="color" id="secondaryHalfPipColor" value="#909090" oninput="setSettings()" />
+      </div>
+      <div type="color" class="sdpi-item">
+        <div class="sdpi-item-label">No Pip Color</div>
+        <input class="sdpi-item-value sdProperty" type="color" id="secondaryNoPipColor" value="#303030" oninput="setSettings()" />
+      </div>
+    </div>
+  </div>
+  <hr />
+  <div type="group" class="sdpi-item">
+    <div class="sdpi-item-label">Alarm (SYS)</div>
+    <div class="sdpi-item-group">
+      <div class="sdpi-item">
+        <div class="sdpi-item-label" onclick="clearFileName('tertiaryImage');">Image</div>
+        <div class="sdpi-item-group file">
+          <input class="sdpi-item-value sdProperty sdFile" type="file" id="tertiaryImage" accept=".jpg,.jpeg,.png,.ico,.gif,.bmp,.webp,.svg" oninput="setSettings()" />
+          <label class="sdpi-file-info" for="tertiaryImage" id="tertiaryImageFilename">No file...</label>
+          <label class="sdpi-file-label" for="tertiaryImage">Choose file...</label>
+        </div>
+      </div>
+      <div type="color" class="sdpi-item">
+        <div class="sdpi-item-label">Pip Color</div>
+        <input class="sdpi-item-value sdProperty" type="color" id="tertiaryPipColor" value="#ffffff" oninput="setSettings()" />
+      </div>
+      <div type="color" class="sdpi-item">
+        <div class="sdpi-item-label">Half Pip Color</div>
+        <input class="sdpi-item-value sdProperty" type="color" id="tertiaryHalfPipColor" value="#909090" oninput="setSettings()" />
+      </div>
+      <div type="color" class="sdpi-item">
+        <div class="sdpi-item-label">No Pip Color</div>
+        <input class="sdpi-item-value sdProperty" type="color" id="tertiaryNoPipColor" value="#303030" oninput="setSettings()" />
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

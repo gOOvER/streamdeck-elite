@@ -1,0 +1,216 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+  "Name": "Elite Dangerous",
+  "Version": "3.0.0.0",
+  "Author": "gOOvER",
+  "Description": "Native Stream Deck plugin for Elite Dangerous with live journal telemetry, dynamic button rendering, automatic profile switching, and DirectInput keyboard simulation.",
+  "Category": "Elite Dangerous",
+  "CategoryIcon": "imgs/categoryIcon",
+  "Icon": "imgs/pluginIcon",
+  "CodePath": "bin/plugin.js",
+  "URL": "https://github.com/gOOvER/streamdeck-elite",
+  "UUID": "com.goover.elite",
+  "SDKVersion": 2,
+  "Nodejs": {
+    "Version": "24",
+    "Debug": "enabled"
+  },
+  "Software": {
+    "MinimumVersion": "7.1"
+  },
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "Actions": [
+    {
+      "UUID": "com.goover.elite.alarm",
+      "Name": "Alarm Button",
+      "Icon": "imgs/icon",
+      "Tooltip": "Elite Dangerous Alarm Button",
+      "PropertyInspectorPath": "ui/elite/alarm.html",
+      "SupportedInMultiActions": false,
+      "States": [
+        {
+          "Image": "imgs/Default",
+          "TitleAlignment": "bottom",
+          "FontSize": 8
+        }
+      ]
+    },
+    {
+      "UUID": "com.goover.elite.fss",
+      "Name": "FSS Button",
+      "Icon": "imgs/icon",
+      "Tooltip": "Elite Dangerous FSS Button",
+      "PropertyInspectorPath": "ui/elite/fss.html",
+      "SupportedInMultiActions": false,
+      "States": [
+        {
+          "Image": "imgs/Default",
+          "TitleAlignment": "bottom",
+          "FontSize": 8
+        }
+      ]
+    },
+    {
+      "UUID": "com.goover.elite.hyperspace",
+      "Name": "Hyperspace Button",
+      "Icon": "imgs/icon",
+      "Tooltip": "Elite Dangerous Hyperspace Button",
+      "PropertyInspectorPath": "ui/elite/hyperspace.html",
+      "SupportedInMultiActions": false,
+      "States": [
+        {
+          "Image": "imgs/Default",
+          "TitleAlignment": "bottom",
+          "FontSize": 8
+        }
+      ]
+    },
+    {
+      "UUID": "com.goover.elite.route",
+      "Name": "Route Button",
+      "Icon": "imgs/icon",
+      "Tooltip": "Elite Dangerous Route Button",
+      "PropertyInspectorPath": "ui/elite/route.html",
+      "SupportedInMultiActions": false,
+      "States": [
+        {
+          "Image": "imgs/Default",
+          "TitleAlignment": "bottom",
+          "FontSize": 8
+        }
+      ]
+    },
+    {
+      "UUID": "com.goover.elite.limpet",
+      "Name": "Limpet Button",
+      "Icon": "imgs/icon",
+      "Tooltip": "Elite Dangerous Limpet Controller Button",
+      "PropertyInspectorPath": "ui/elite/limpet.html",
+      "SupportedInMultiActions": false,
+      "States": [
+        {
+          "Image": "imgs/Default",
+          "TitleAlignment": "bottom",
+          "FontSize": 8
+        }
+      ]
+    },
+    {
+      "UUID": "com.goover.elite.power",
+      "Name": "Power Button",
+      "Icon": "imgs/icon",
+      "Tooltip": "Elite Dangerous Power Distributor Button",
+      "PropertyInspectorPath": "ui/elite/power.html",
+      "SupportedInMultiActions": false,
+      "States": [
+        {
+          "Image": "imgs/Default",
+          "TitleAlignment": "bottom",
+          "FontSize": 8
+        }
+      ]
+    },
+    {
+      "UUID": "com.goover.elite.static",
+      "Name": "Static Button",
+      "Icon": "imgs/icon",
+      "Tooltip": "Elite Dangerous Static Button",
+      "PropertyInspectorPath": "ui/elite/static.html",
+      "SupportedInMultiActions": true,
+      "States": [
+        {
+          "Image": "imgs/Default",
+          "TitleAlignment": "bottom",
+          "FontSize": 8
+        }
+      ]
+    },
+    {
+      "UUID": "com.goover.elite.repeatingstatic",
+      "Name": "Repeating Static Button",
+      "Icon": "imgs/icon",
+      "Tooltip": "Elite Dangerous Repeating Static Button",
+      "PropertyInspectorPath": "ui/elite/repeatingstatic.html",
+      "SupportedInMultiActions": false,
+      "States": [
+        {
+          "Image": "imgs/Default",
+          "TitleAlignment": "bottom",
+          "FontSize": 8
+        }
+      ]
+    },
+    {
+      "UUID": "com.goover.elite.toggle",
+      "Name": "Toggle Button",
+      "Icon": "imgs/icon",
+      "Tooltip": "Elite Dangerous Toggle Button",
+      "PropertyInspectorPath": "ui/elite/toggle.html",
+      "SupportedInMultiActions": false,
+      "States": [
+        {
+          "Image": "imgs/Default",
+          "TitleAlignment": "bottom",
+          "FontSize": 8
+        }
+      ]
+    },
+    {
+      "UUID": "com.goover.elite.firegroup",
+      "Name": "Firegroup Button",
+      "Icon": "imgs/icon",
+      "Tooltip": "Elite Dangerous Firegroup Controller Button",
+      "PropertyInspectorPath": "ui/elite/firegroup.html",
+      "SupportedInMultiActions": false,
+      "States": [
+        {
+          "Image": "imgs/Default",
+          "TitleAlignment": "bottom",
+          "FontSize": 8
+        }
+      ]
+    },
+    {
+      "UUID": "com.goover.elite.dial",
+      "Name": "Dial Button",
+      "Icon": "imgs/pluginIcon",
+      "Controllers": ["Encoder"],
+      "Tooltip": "Elite Dangerous Dial Button",
+      "PropertyInspectorPath": "ui/elite/dial.html",
+      "SupportedInMultiActions": false,
+      "Encoder": {
+        "Icon": "imgs/pluginDialIcon",
+        "layout": "layouts/layout2.json"
+      },
+      "States": [
+        {
+          "Image": "imgs/pluginIcon"
+        }
+      ]
+    },
+    {
+      "UUID": "com.goover.elite.firegroupdial",
+      "Name": "FireGroup Dial",
+      "Icon": "imgs/pluginIcon",
+      "Controllers": ["Encoder"],
+      "Tooltip": "Elite Dangerous FireGroup Dial",
+      "PropertyInspectorPath": "ui/elite/firegroupdial.html",
+      "SupportedInMultiActions": false,
+      "Encoder": {
+        "Icon": "imgs/pluginDialIcon",
+        "layout": "layouts/layout1.json"
+      },
+      "States": [
+        {
+          "Image": "imgs/pluginIcon"
+        }
+      ]
+    }
+  ],
+  "Profiles": []
+}

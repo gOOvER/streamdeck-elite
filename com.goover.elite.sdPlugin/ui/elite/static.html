@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Elite Dangerous — Static</title>
+  <link rel="stylesheet" href="../sdpi.css" />
+  <script src="../pi-common.js"></script>
+  <script src="../pi-options.js"></script>
+</head>
+<body>
+<div class="sdpi-wrapper">
+  <div class="sdpi-item">
+    <div class="sdpi-item-label">Function</div>
+    <select class="sdpi-item-value select sdProperty" id="function" oninput="setSettings()"></select>
+  </div>
+  <div class="sdpi-item">
+    <div class="sdpi-item-label" onclick="clearFileName('clickSound');">Sound</div>
+    <div class="sdpi-item-group file">
+      <input class="sdpi-item-value sdProperty sdFile" type="file" id="clickSound" accept=".wav" oninput="setSettings()" />
+      <label class="sdpi-file-info" for="clickSound" id="clickSoundFilename">No file...</label>
+      <label class="sdpi-file-label" for="clickSound">Choose file...</label>
+    </div>
+  </div>
+</div>
+<script>
+  window.populateEliteSelect("function", [
+    "combat", "fighter", "misc", "navigation", "ship",
+    "srv", "hyperspace", "onFoot", "scanners", "toggles", "fireGroups"
+  ]);
+</script>
+</body>
+</html>

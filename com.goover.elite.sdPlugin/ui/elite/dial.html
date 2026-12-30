@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Elite Dangerous — Dial</title>
+  <link rel="stylesheet" href="../sdpi.css" />
+  <script src="../pi-common.js"></script>
+  <script src="../pi-options.js"></script>
+</head>
+<body>
+<div class="sdpi-wrapper">
+  <div class="sdpi-item">
+    <div class="sdpi-item-label">Dial CW</div>
+    <select class="sdpi-item-value select sdProperty" id="functioncw" oninput="setSettings()">
+      <optgroup label="Galaxy Map">
+        <option value="CamTranslateForward">GalMap Forward</option>
+        <option value="CamTranslateBackward">GalMap Backward</option>
+        <option value="CamTranslateLeft">GalMap Left</option>
+        <option value="CamTranslateRight">GalMap Right</option>
+      </optgroup>
+      <optgroup label="Misc">
+        <option value="RadarDecreaseRange">Dec Sensor Range</option>
+        <option value="RadarIncreaseRange">Inc Sensor Range</option>
+      </optgroup>
+      <optgroup label="Scanners">
+        <option value="ExplorationFSSZoomIn">Zoom FSS In</option>
+      </optgroup>
+    </select>
+  </div>
+  <div class="sdpi-item">
+    <div class="sdpi-item-label">Dial CCW</div>
+    <select class="sdpi-item-value select sdProperty" id="functionccw" oninput="setSettings()">
+      <optgroup label="Galaxy Map">
+        <option value="CamTranslateForward">GalMap Forward</option>
+        <option value="CamTranslateBackward">GalMap Backward</option>
+        <option value="CamTranslateLeft">GalMap Left</option>
+        <option value="CamTranslateRight">GalMap Right</option>
+      </optgroup>
+      <optgroup label="Misc">
+        <option value="RadarDecreaseRange">Dec Sensor Range</option>
+        <option value="RadarIncreaseRange">Inc Sensor Range</option>
+      </optgroup>
+      <optgroup label="Scanners">
+        <option value="ExplorationFSSZoomOut">Zoom FSS Out</option>
+      </optgroup>
+    </select>
+  </div>
+  <div class="sdpi-item">
+    <div class="sdpi-item-label">Dial Press</div>
+    <select class="sdpi-item-value select sdProperty" id="functionpress" oninput="setSettings()"></select>
+  </div>
+  <div class="sdpi-item">
+    <div class="sdpi-item-label">Touch Press</div>
+    <select class="sdpi-item-value select sdProperty" id="functiontouchpress" oninput="setSettings()"></select>
+  </div>
+  <div class="sdpi-item">
+    <div class="sdpi-item-label">Touch Longpress</div>
+    <select class="sdpi-item-value select sdProperty" id="functiontouchlongpress" oninput="setSettings()"></select>
+  </div>
+</div>
+<script>
+  const groups = ["combat", "fighter", "misc", "navigation", "ship", "srv", "hyperspace", "onFoot", "toggles", "fireGroups"];
+  window.populateEliteSelect("functionpress", groups);
+  window.populateEliteSelect("functiontouchpress", groups);
+  window.populateEliteSelect("functiontouchlongpress", groups);
+</script>
+</body>
+</html>
