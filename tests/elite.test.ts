@@ -91,7 +91,7 @@ describe("EliteStateStore", () => {
     const store = new EliteStateStore();
     store.handleStatusJson({
       Flags: StatusFlags.ShieldsUp | StatusFlags.LandingGearDown | StatusFlags.Supercruise,
-      Flags2: MoreStatusFlags.OnFoot,
+      Flags2: MoreStatusFlags.OnFoot | MoreStatusFlags.SupercruiseOvercharge | MoreStatusFlags.SupercruiseAssist,
       Pips: [6, 4, 2],
       FireGroup: 2,
       GuiFocus: StatusGuiFocus.FSSMode
@@ -101,6 +101,8 @@ describe("EliteStateStore", () => {
     expect(store.status.landingGearDown).toBe(true);
     expect(store.status.supercruise).toBe(true);
     expect(store.status.onFoot).toBe(true);
+    expect(store.status.supercruiseOvercharge).toBe(true);
+    expect(store.status.supercruiseAssist).toBe(true);
     expect(store.status.pips).toEqual([6, 4, 2]);
     expect(store.status.firegroup).toBe(2);
     expect(store.status.guiFocus).toBe(StatusGuiFocus.FSSMode);

@@ -62,6 +62,9 @@ export class ToggleAction extends BaseStatefulEliteAction<ToggleSettings> {
       case "Supercruise":
         isPrimary = s.supercruise;
         break;
+      case "UseBoostJuice":
+        isPrimary = s.supercruiseOvercharge;
+        break;
       case "ToggleButtonUpInput":
         isPrimary = s.silentRunning;
         break;

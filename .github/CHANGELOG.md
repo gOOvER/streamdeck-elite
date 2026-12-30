@@ -13,6 +13,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Complete migration to the official Elgato **Node.js / TypeScript Stream Deck SDK (`@elgato/streamdeck` v2, Node.js 24+, Stream Deck 7.1+)**.
 - Native Windows DirectInput hardware scancode simulation (`user32.dll` `SendInput` with `KEYEVENTF_SCANCODE` & `KEYEVENTF_EXTENDEDKEY`), native WAV playback (`winmm.dll` `PlaySoundW`), and Known Folder lookup (`shell32.dll` `SHGetKnownFolderPath` with proper `CoTaskMemFree`) via `koffi` FFI.
 - Dynamic versioned `.binds` discovery across LocalAppData, Steam libraries, and Epic Games manifests (automatically picks the highest `*.X.Y.binds` version including `.4.2.binds` and future versions).
+- Elite Dangerous Update 18+ `Flags2` telemetry support for **Supercruise Overcharge (SCO)** (Bit 20) and **Supercruise Assist** (Bit 21), including a live SCO Toggle action and auto-profile-switching rules.
+- HiDPI `@2x` variants for `Default@2x.png` and `pluginDialIcon@2x.png`.
 - Vector SVG overlay rendering for Power Distributor Pips, Remaining Jumps, and Limpet counters (preserving animated GIFs and `#ff00ff` hide color).
 - Unit test suite (`vitest`) covering `.binds` XML parsing, CRLF `StartPreset` handling, keyboard-layout scancode remapping, `Status.json`/Journal state decoding, and SVG overlay rendering.
 - GitHub Actions CI workflow (`.github/workflows/ci.yml`), `CONTRIBUTORS.md`, `.github/FUNDING.yml`, and local visual assets (`.github/assets/`).

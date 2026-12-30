@@ -62,7 +62,9 @@ export const MoreStatusFlags = {
   BreathableAtmosphere: 1 << 16,
   TelepresenceMulticrew: 1 << 17,
   PhysicalMulticrew: 1 << 18,
-  FsdHyperdriveCharging: 1 << 19
+  FsdHyperdriveCharging: 1 << 19,
+  SupercruiseOvercharge: 1 << 20,
+  SupercruiseAssist: 1 << 21
 } as const;
 
 export enum StatusGuiFocus {
@@ -143,6 +145,8 @@ export interface EliteStatusData {
   telepresenceMulticrew: boolean;
   physicalMulticrew: boolean;
   fsdHyperdriveCharging: boolean;
+  supercruiseOvercharge: boolean;
+  supercruiseAssist: boolean;
 }
 
 export function createDefaultStatusData(): EliteStatusData {
@@ -201,6 +205,8 @@ export function createDefaultStatusData(): EliteStatusData {
     breathableAtmosphere: false,
     telepresenceMulticrew: false,
     physicalMulticrew: false,
-    fsdHyperdriveCharging: false
+    fsdHyperdriveCharging: false,
+    supercruiseOvercharge: false,
+    supercruiseAssist: false
   };
 }

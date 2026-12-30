@@ -38,11 +38,11 @@ If you press a key on your keyboard or HOTAS, the Stream Deck buttons update aut
 
 ## Supported Actions (12)
 
-### 1. Toggle Button (18 live-synced toggles)
+### 1. Toggle Button (19 live-synced toggles)
 Shows live ON/OFF state from `Status.json` and supports an optional `.wav` click sound:
 - Analysis Mode, Cargo Scoop, Flight Assist, Galaxy Map, Hardpoints, Landing Gear, Lights, Night Vision, Silent Running
 - SRV Drive Assist, SRV Handbrake, SRV Turret
-- Supercruise, System Map
+- Supercruise, **Supercruise Overcharge (SCO)** (`UseBoostJuice`), System Map
 - Comms Panel, Nav Panel, Role Panel, Systems Panel
 
 > For Odyssey On-Foot mode, Galaxy Map, System Map, Lights, and Night Vision automatically use the corresponding on-foot bindings.
@@ -112,7 +112,7 @@ It dynamically selects the **highest versioned `.binds` file** (e.g. `Custom.4.2
 
 ## Automatic Profile Switching
 
-You can configure `Profiles` in `com.goover.elite.sdPlugin/manifest.json` to switch Stream Deck profiles automatically based on live in-game states (e.g., `Hardpoints`, `InSRV`, `OnFoot`, `Supercruise`, `FSSMode`, `GalaxyMap`, `Main`, and `Inv*` negations). The plugin only switches profiles while `EliteDangerous64.exe` is running.
+You can configure `Profiles` in `com.goover.elite.sdPlugin/manifest.json` to switch Stream Deck profiles automatically based on live in-game states (e.g., `Hardpoints`, `InSRV`, `OnFoot`, `Supercruise`, `SupercruiseOvercharge`, `SupercruiseAssist`, `FSSMode`, `GalaxyMap`, `Main`, and `Inv*` negations). The plugin only switches profiles while `EliteDangerous64.exe` is running.
 
 ---
 

@@ -112,7 +112,11 @@ const CONDITION_MATCHERS: Array<[string, () => boolean]> = [
   ["invphysicalmulticrew", () => !eliteState.status.physicalMulticrew],
   ["physicalmulticrew", () => eliteState.status.physicalMulticrew],
   ["invfsdhyperdrivecharging", () => !eliteState.status.fsdHyperdriveCharging],
-  ["fsdhyperdrivecharging", () => eliteState.status.fsdHyperdriveCharging]
+  ["fsdhyperdrivecharging", () => eliteState.status.fsdHyperdriveCharging],
+  ["invsupercruiseovercharge", () => !eliteState.status.supercruiseOvercharge],
+  ["supercruiseovercharge", () => eliteState.status.supercruiseOvercharge],
+  ["invsupercruiseassist", () => !eliteState.status.supercruiseAssist],
+  ["supercruiseassist", () => eliteState.status.supercruiseAssist]
 ];
 
 export class ProfileSwitcher {

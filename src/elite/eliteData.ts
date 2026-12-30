@@ -163,6 +163,8 @@ export class EliteStateStore extends EventEmitter {
     s.telepresenceMulticrew = (flags2 & MoreStatusFlags.TelepresenceMulticrew) !== 0;
     s.physicalMulticrew = (flags2 & MoreStatusFlags.PhysicalMulticrew) !== 0;
     s.fsdHyperdriveCharging = (flags2 & MoreStatusFlags.FsdHyperdriveCharging) !== 0;
+    s.supercruiseOvercharge = (flags2 & MoreStatusFlags.SupercruiseOvercharge) !== 0;
+    s.supercruiseAssist = (flags2 & MoreStatusFlags.SupercruiseAssist) !== 0;
 
     this.emit("status", s);
     this.emit("change");
